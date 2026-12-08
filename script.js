@@ -16,6 +16,8 @@ const BLOCKED_DATES = [
     '2026-10-25',
     '2026-10-10',  // October 10-11 weekend
     '2026-10-11',
+    '2026-12-12',  // December 12-13 weekend
+    '2026-12-13',
 ];
 
 function buildOrderSummaryText() {
